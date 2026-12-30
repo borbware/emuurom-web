@@ -20,7 +20,7 @@ Answers to some common problems with EMUUROM.
 * If you are using a controller with a Nintendo layout, your buttons may act weird in EMUUROM.
   * To fix it, turn off *View > Settings > Controller > Advanced Settings > Use Nintendo Button Layout*
 * PS5 Controller Dpad and Start button do not work
-	* Steam version: Go to *View > Settings > Controller > General Controller Settings* and select *PlayStation Configuration Support*.
+	* Steam version: In your library, right-click EMUUROM, choose *Properties > Controller* and select *Enable Steam Input*. Then restart the game. If the buttons still do nothing, check [the overlay and admin rights](https://steamvaults.org/blog/steam-controller-detected-but-not-working-in-game#overlay-admin).
 	* Itch.io version:
 		* Using Steam is the easiest option with the Itch version as well: Add the game as a third-party application In Steam Library view, and in the lower left corner, click *Add a game > Add a non-Steam game*. Then, follow the instructions above.
 		* Outside of Steam, there isn't a free single working solution afaik. For a partial solution, install [DualsenseX](https://dualsensex.com/) and set Controller Emulation to...
